@@ -1,3 +1,3 @@
-### secret archives
+### walmart edition
 
-a few books and resources 🤓🤓🤓
+a few books, links, and other resources for different subjects
