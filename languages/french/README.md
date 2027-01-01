@@ -9,6 +9,9 @@
 
 - [Français interactif](https://www.laits.utexas.edu/fi/) - University of Texas at Austin, first-year French
 
-# borrow with a free Internet Archive account
+# other useful resources
 
-- [Teach Yourself French](https://archive.org/details/teachyourselffre00adam) - John Adams and Norman Scarlyn Wilson
+- [Lawless French](https://www.lawlessfrench.com/) - free lessons
+- [Language Transfer](https://www.languagetransfer.org/) - free audio courses, includes french
+- [WordReference](https://www.wordreference.com/) - dictionary and forums
+- [Anki](https://apps.ankiweb.net/) - flashcards

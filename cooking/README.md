@@ -1,4 +1,14 @@
-# free cooking resources
+# other useful resources
 
-- [Making Smoothies with More Calories and Protein](https://albertahealthservices.ca/assets/info/nutrition/if-nfs-making-smoothies-with-more-calories-and-protein.pdf) - Alberta Health Services, PDF
-- [100 Macro Friendly Recipes](https://www.iifym.com/) - IIFYM, links to the publisher's site
+## recipes
+
+- [Panlasang Pinoy](https://panlasangpinoy.com/) - filipino recipes
+- [Budget Bytes](https://www.budgetbytes.com/) - cheap recipes with the cost per serving
+- [Serious Eats](https://www.seriouseats.com/) - recipes and cooking technique
+- [Just One Cookbook](https://www.justonecookbook.com/) - japanese recipes
+- [SuperCook](https://www.supercook.com/) - finds recipes from ingredients you already have
+
+## nutrition
+
+- [USDA FoodData Central](https://fdc.nal.usda.gov/) - calories and macros of foods
+- [Cronometer](https://cronometer.com/) - calorie and macro tracker, some parts paid
