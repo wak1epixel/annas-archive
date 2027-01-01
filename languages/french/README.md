@@ -4,3 +4,11 @@
 - [Le Monde perdu](https://fccm.github.io/bilingual-literature/A_C_Doyle/The_Lost_World/The_Lost_World-01.html)
 - [Les Aventures de Sherlock Holmes](https://fccm.github.io/bilingual-literature/A_C_Doyle/The_Adventures_of_Sherlock_Holmes/A_Scandal_in_Bohemia.html)
 - [Roméo et Juliette](https://fccm.github.io/bilingual-literature/Shakespeare/Romeo_and_Juliet/Romeo_and_Juliet.html)
+
+# free french textbook
+
+- [Français interactif](https://www.laits.utexas.edu/fi/) - University of Texas at Austin, first-year French
+
+# borrow with a free Internet Archive account
+
+- [Teach Yourself French](https://archive.org/details/teachyourselffre00adam) - John Adams and Norman Scarlyn Wilson
